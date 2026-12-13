@@ -1,3 +1,6 @@
+@use "sass:color";
+@use "variables" as *;
+
 .pagination {
   margin-top: 50px;
 
@@ -16,7 +19,7 @@
       margin: 0 auto;
       padding: 5px 10px;
       background: $background;
-      color: transparentize($color, .7);
+      color: color.adjust($color, $alpha: -.7);
       font-size: .8rem;
       text-transform: uppercase;
       text-decoration: none;

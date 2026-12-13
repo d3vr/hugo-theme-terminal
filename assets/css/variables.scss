@@ -1,5 +1,8 @@
+@use "sass:color";
+
 /* COLOR VARIABLES */
-$background: mix($accent, #1D1E28, 2%);
+$accent: #FFA86A !default;
+$background: color.mix($accent, #1D1E28, 2%);
 $color: white;
 $border-color: rgba(255, 255, 255, .1);
 

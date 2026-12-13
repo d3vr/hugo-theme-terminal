@@ -1,18 +1,16 @@
-@import "variables";
+@use "font";
+@use "buttons";
+@use "form";
 
-@import "font";
-@import "buttons";
-@import "form";
+@use "header";
+@use "menu";
+@use "logo";
+@use "main";
+@use "post";
+@use "pagination";
+@use "footer";
 
-@import "header";
-@import "menu";
-@import "logo";
-@import "main";
-@import "post";
-@import "pagination";
-@import "footer";
-
-@import "syntax";
-@import "code";
-@import "terms";
-@import "gist";
+@use "syntax";
+@use "code";
+@use "terms";
+@use "gist";

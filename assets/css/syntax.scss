@@ -1,3 +1,6 @@
+@use "sass:color";
+@use "variables" as *;
+
 code[class*=language-],pre[class*=language-]{color:#ccc;background:0 0;font-family:Consolas,Monaco,'Andale Mono','Ubuntu Mono',monospace;font-size:1em;text-align:left;white-space:pre;word-spacing:normal;word-break:normal;word-wrap:normal;line-height:1.5;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-hyphens:none;-moz-hyphens:none;-ms-hyphens:none;hyphens:none}pre[class*=language-]{padding:1em;margin:.5em 0;overflow:auto}:not(pre)>code[class*=language-],pre[class*=language-]{background:#2d2d2d}:not(pre)>code[class*=language-]{padding:.1em;border-radius:.3em;white-space:normal}.token.block-comment,.token.cdata,.token.comment,.token.doctype,.token.prolog{color:#999}.token.punctuation{color:#ccc}.token.attr-name,.token.deleted,.token.namespace,.token.tag{color:#e2777a}.token.function-name{color:#6196cc}.token.boolean,.token.function,.token.number{color:#f08d49}.token.class-name,.token.constant,.token.property,.token.symbol{color:#f8c555}.token.atrule,.token.builtin,.token.important,.token.keyword,.token.selector{color:#cc99cd}.token.attr-value,.token.char,.token.regex,.token.string,.token.variable{color:#7ec699}.token.entity,.token.operator,.token.url{color:#67cdcc}.token.bold,.token.important{font-weight:700}.token.italic{font-style:italic}.token.entity{cursor:help}.token.inserted{color:green}
 
 /* Background */ .bg { color: #ffffff; background-color: #1f1f24; }
@@ -7,7 +10,7 @@ code[class*=language-],pre[class*=language-]{color:#ccc;background:0 0;font-fami
 /* CodeLine */ .chroma .cl {  }
 /* LineTableTD */ .chroma .lntd { vertical-align: top; padding: 0; margin: 0; border: 0; }
 /* LineTable */ .chroma .lntable { border-spacing: 0; padding: 0; margin: 0; border: 0; }
-/* LineHighlight */ .chroma .hl { background-color: transparentize(mix($accent, #999, 90%), .92) }
+/* LineHighlight */ .chroma .hl { background-color: color.adjust(color.mix($accent, #999, 90%), $alpha: -.92) }
 /* LineNumbersTable */ .chroma .lnt { white-space: pre; user-select: none; margin-right: 0.4em; padding: 0 0.4em 0 0.4em;color: #7f7f7f }
 /* LineNumbers */ .chroma .ln { white-space: pre; user-select: none; margin-right: 0.4em; padding: 0 0.4em 0 0.4em;color: #7f7f7f }
 /* Line */ .chroma .line { display: flex; }
@@ -20,21 +23,21 @@ code[class*=language-],pre[class*=language-]{color:#ccc;background:0 0;font-fami
 /* KeywordType */ .chroma .kt { color: $accent }
 /* Name */ .chroma .n {  }
 /* NameAttribute */ .chroma .na {  }
-/* NameBuiltin */ .chroma .nb { color: transparentize($accent, .3) }
-/* NameBuiltinPseudo */ .chroma .bp { color: transparentize($accent, .3) }
-/* NameClass */ .chroma .nc { color: transparentize($accent, .3) }
+/* NameBuiltin */ .chroma .nb { color: color.adjust($accent, $alpha: -.3) }
+/* NameBuiltinPseudo */ .chroma .bp { color: color.adjust($accent, $alpha: -.3) }
+/* NameClass */ .chroma .nc { color: color.adjust($accent, $alpha: -.3) }
 /* NameConstant */ .chroma .no {  }
 /* NameDecorator */ .chroma .nd {  }
 /* NameEntity */ .chroma .ni {  }
 /* NameException */ .chroma .ne {  }
-/* NameFunction */ .chroma .nf { color: mix($accent, #999, .9) }
+/* NameFunction */ .chroma .nf { color: color.mix($accent, #999, 0.9%) }
 /* NameFunctionMagic */ .chroma .fm {  }
 /* NameLabel */ .chroma .nl {  }
 /* NameNamespace */ .chroma .nn {  }
 /* NameOther */ .chroma .nx {  }
 /* NameProperty */ .chroma .py {  }
 /* NameTag */ .chroma .nt {  }
-/* NameVariable */ .chroma .nv { color: transparentize($accent, .3) }
+/* NameVariable */ .chroma .nv { color: color.adjust($accent, $alpha: -.3) }
 /* NameVariableClass */ .chroma .vc {  }
 /* NameVariableGlobal */ .chroma .vg {  }
 /* NameVariableInstance */ .chroma .vi {  }

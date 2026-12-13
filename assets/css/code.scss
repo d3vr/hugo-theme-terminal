@@ -1,5 +1,8 @@
+@use "sass:color";
+@use "variables" as *;
+
 .collapsable-code {
-  $border-color: mix($accent, #999, 90%);
+  $border-color: color.mix($accent, #999, 90%);
 
   position: relative;
   width: 100%;

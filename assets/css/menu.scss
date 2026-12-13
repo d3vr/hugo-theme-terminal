@@ -1,7 +1,10 @@
+@use "sass:color";
+@use "variables" as *;
+
 @mixin menu {
   display: none;
   flex-direction: column;
-  $shadow-color: transparentize($background, .2);
+  $shadow-color: color.adjust($background, $alpha: -.2);
   $shadow: 0 10px $shadow-color, -10px 10px $shadow-color, 10px 10px $shadow-color;
   position: absolute;
   background: $background;

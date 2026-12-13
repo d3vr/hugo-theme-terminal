@@ -1,3 +1,6 @@
+@use "sass:color";
+@use "variables" as *;
+
 html {
   box-sizing: border-box;
 }
@@ -139,7 +142,7 @@ figure {
 code, kbd {
   font-family: 'Fira Code', Monaco, Consolas, Ubuntu Mono, monospace !important;
   font-feature-settings: normal;
-  background: transparentize($accent, .8);
+  background: color.adjust($accent, $alpha: -.8);
   color: $accent;
   padding: 1px 6px;
   margin: 0 2px;
@@ -213,7 +216,7 @@ blockquote {
 
   &.twitter-tweet {
     position: relative;
-    background: transparentize($accent, .9);
+    background: color.adjust($accent, $alpha: -.9);
     font: inherit;
     color: inherit;
     border: 1px solid $accent;
